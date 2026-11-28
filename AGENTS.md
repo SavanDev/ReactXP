@@ -172,9 +172,8 @@ qemu-system-i386 -enable-kvm -m 1024 -cdrom ../reactxp-build/bootcd.iso -boot d 
   `liveimg.iso`.
 - A first run, or any run after the toolchain script changes, takes about an
   hour, because it builds GCC.
-- Pushes to `master` have not always started a run. If one does not appear,
-  start it with `gh workflow run build.yml --ref master` and say that it was
-  started by hand.
+- A run can also be started by hand with
+  `gh workflow run build.yml --ref master`.
 
 ## Documentation and language
 
